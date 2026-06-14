@@ -90,7 +90,7 @@ public class Spawner : MonoBehaviour
 }
 ```
 
-![Gameplay](docs/gameplay.png)
+![Gameplay](docs/gameplay.jpg)
 
 ---
 
@@ -185,7 +185,7 @@ public class GameManager : MonoBehaviour
 }
 ```
 
-![Game Over](docs/gameover.png)
+![Game Over](docs/gameover.jpg)
 
 ---
 
